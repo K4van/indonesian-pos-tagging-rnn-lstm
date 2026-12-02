@@ -1,6 +1,6 @@
 # Part-of-Speech Tagging for Bahasa Indonesia with RNN and LSTM
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_GITHUB_USERNAME/indonesian-pos-tagging-rnn-lstm/blob/main/indonesian_pos_tagging_rnn_lstm.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/K4van/indonesian-pos-tagging-rnn-lstm/blob/main/indonesian_pos_tagging_rnn_lstm.ipynb)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.16%2B-orange)
 
 > **Many-to-many sequence labelling:** a neural network reads an Indonesian sentence word by word and assigns a grammatical tag (noun, verb, adjective, ...) to **every** word. We compare a feed-forward network, a SimpleRNN, an LSTM and their bidirectional versions on the manually annotated *IDN Tagged Corpus* (10,030 sentences, 23 tags).
