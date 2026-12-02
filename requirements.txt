@@ -1,0 +1,6 @@
+# Tested with Python 3.12, TensorFlow 2.21 / Keras 3.15 (Google Colab already ships compatible versions)
+tensorflow>=2.16
+numpy
+pandas
+matplotlib
+scikit-learn

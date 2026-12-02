@@ -1,0 +1,7 @@
+question,accuracy difference (pts),95% CI low,95% CI high,CI excludes 0
+Does recurrence (context) help?  RNN vs FNN,0.47,0.36,0.57,True
+Does recurrence (context) help?  LSTM vs FNN,0.51,0.4,0.62,True
+Does the right context help?  BiRNN vs RNN,0.29,0.21,0.38,True
+Does the right context help?  BiLSTM vs LSTM,0.25,0.16,0.34,True
+Does gating help (one direction)?  LSTM vs RNN,0.04,-0.02,0.1,False
+Does gating help (both directions)?  BiLSTM vs BiRNN,-0.0,-0.07,0.06,False

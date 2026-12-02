@@ -1,0 +1,11 @@
+true tag,predicted,avg. errors per run,share of all errors %,most frequent words (avg. count)
+NNP,NN,196.7,14.2,"pemerintah (8.3), juru bicara (6.3), rapat (5.0)"
+NN,NNP,159.0,11.5,"tahun (5.3), presiden (5.0), ketua (4.0)"
+SC,IN,121.7,8.8,"dengan (61.0), untuk (40.7), sampai (11.3)"
+IN,SC,95.7,6.9,"dengan (38.7), untuk (36.0), karena (7.0)"
+JJ,NN,49.7,3.6,"misterius (2.0), sentral (2.0), nahas (2.0)"
+FW,NNP,42.0,3.0,"ldr (4.0), of (2.7), npl (2.3)"
+NN,JJ,34.0,2.5,"krisis (5.0), dalam negeri (1.7), terminal (1.3)"
+NN,VB,34.0,2.5,"dimulainya (2.7), kesulitan (2.0), menara (2.0)"
+NNP,FW,34.0,2.5,"spot (5.0), single (1.7), capital (1.7)"
+JJ,VB,27.3,2.0,"jelas (3.0), maju (2.3), gagal (1.7)"

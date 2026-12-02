@@ -1,0 +1,6 @@
+# the corpus is downloaded by the notebook (CC BY-NC-SA 4.0) and is not redistributed in this repository
+data/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+cache/

@@ -1,0 +1,32 @@
+{
+  "fold": 1,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "units": 128,
+  "dropout": 0.3,
+  "batch_size": 32,
+  "max_epochs": 30,
+  "patience": 3,
+  "min_freq": {
+    "word": 2,
+    "p2": 5,
+    "p3": 5,
+    "s2": 5,
+    "s3": 5,
+    "shape": 3
+  },
+  "embedding_dim": {
+    "word": 100,
+    "p2": 16,
+    "p3": 16,
+    "s2": 16,
+    "s3": 16,
+    "shape": 8
+  },
+  "tensorflow": "2.21.0",
+  "keras": "3.15.1",
+  "total_training_minutes": 29.2
+}

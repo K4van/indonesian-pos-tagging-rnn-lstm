@@ -1,0 +1,24 @@
+tag,description,precision,recall,F1,support
+NN,Common noun,96.9,97.7,97.3,12324
+NNP,Proper noun,96.0,95.6,95.8,6963
+VB,Verb,98.2,99.2,98.7,6388
+Z,Punctuation,99.5,99.8,99.7,5326
+IN,Preposition,96.0,96.8,96.4,4213
+CD,Cardinal number,99.3,99.1,99.2,3640
+SC,Subordinating conjunction,95.7,94.5,95.1,2703
+JJ,Adjective,95.3,93.7,94.5,1966
+CC,Coordinating conjunction,98.8,98.0,98.4,1542
+PRP,Personal pronoun,99.9,99.3,99.6,1540
+MD,Modal and auxiliary verb,98.1,98.8,98.4,1072
+PR,Demonstrative pronoun,99.7,99.8,99.7,1041
+RB,Adverb,97.6,95.6,96.6,1029
+FW,Foreign word,88.3,81.7,84.9,454
+SYM,Symbol,99.6,99.2,99.4,440
+NEG,Negation,98.8,98.9,98.9,313
+NND,"Classifier, partitive and measurement noun",97.9,88.5,92.9,283
+OD,Ordinal number,86.3,91.1,88.6,138
+DT,Determiner / article,100.0,93.3,96.6,75
+X,Unknown,48.2,25.2,33.1,70
+WH,Question word,85.2,89.3,87.2,56
+RP,Particle,91.7,90.1,90.9,37
+UH,Interjection,50.0,40.0,44.4,5
